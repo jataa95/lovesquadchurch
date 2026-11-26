@@ -3,6 +3,7 @@ import Navbar from "@/components/layout/Navbar/Navbar"; // Adjust import path ba
 import TextReveal from "@/components/ui/TextReveal";
 import SmoothAnchors from "@/components/ui/SmoothAnchors";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
       <body className={`${spaceGrotesk.variable} ${poppins.variable} bg-[#0B0B0B] text-[#F9E9D3] antialiased`}>
         <Navbar />
         <main>{children}</main>
+        <OjdznCredit from="lovesquadchurch" />
         <TextReveal />
         <SmoothAnchors />
       </body>
